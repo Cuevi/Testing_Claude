@@ -6,7 +6,7 @@
       "fecha": "2026-12-25",
       "version": "0.1.0",
       "codigo": "CHG-0001",
-      "pr": null,
+      "pr": 2,
       "descripcion": "Se añaden CLAUDE.md con las normas de trabajo y el registro de cambios CHANGELOG.json."
     }
   ]
